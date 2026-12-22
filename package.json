@@ -1,0 +1,15 @@
+{
+  "name": "tiny-url-pages",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Zero-cost, static tiny URL redirector powered by GitHub Pages.",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "add": "node scripts/add.mjs",
+    "test": "node --test tests/*.test.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
